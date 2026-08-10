@@ -5,8 +5,8 @@ import java.util.stream.Collectors;
 
 public class LC347_TopKFrequentElements {
     public static void main(String[] args) {
-        int[] nums = {1};
-        int k = 1;
+        int[] nums = {1,2,2,3,3,3,4};
+        int k = 2;
         int[] out = topKFrequent(nums, k);
         Arrays.stream(out).forEach(System.out::println);
     }
