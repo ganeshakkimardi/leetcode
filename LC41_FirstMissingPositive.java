@@ -11,13 +11,12 @@ public class LC41_FirstMissingPositive {
     private static int firstMissingPositive(int[] nums) {
         int filteredNums[] = Arrays.stream(nums).filter(n -> n > 0).toArray();
         int target = 1;
-
         Arrays.sort(filteredNums);
 
         for (int n : filteredNums) {
-            if(n == target) {
+            if (n == target) {
                 target++;
-            } else if(n > target) {
+            } else if (n > target) {
                 return target;
             }
         }
