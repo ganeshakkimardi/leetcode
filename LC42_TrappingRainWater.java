@@ -30,5 +30,27 @@ public class LC42_TrappingRainWater {
                 out += diff[i];
         }
         return out;
+
+//        int left = 0, right = height.length - 1, leftMax = 0, rightMax = 0;
+//        int water = 0;
+//        while(left < right) {
+//            if (height[left] <= height[right]) {
+//                if (height[left] > leftMax)
+//                    leftMax = height[left];
+//                else {
+//                    water = water + leftMax - height[left];
+//                }
+//                left++;
+//            } else {
+//                if (height[right] > rightMax)
+//                    rightMax = height[right];
+//                else {
+//                    water = water + rightMax - height[right];
+//                }
+//                right--;
+//            }
+//
+//        }
+//        return water;
     }
 }
